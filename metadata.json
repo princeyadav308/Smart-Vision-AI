@@ -1,0 +1,8 @@
+{
+  "name": "Smart Vision AI - Maritime Safety",
+  "description": "Real-time AI-powered safety monitoring system for maritime vessels, detecting PPE violations, fire, intrusion, and more using Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

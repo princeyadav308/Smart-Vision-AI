@@ -66,11 +66,11 @@ A sophisticated AI-powered computer vision system designed to enhance safety pro
 - **Icons**: [Lucide React](https://lucide.dev/)
 - **State Management**: React Hooks & Context
 
-## 🏗️ System Architecture & How It Works
+## System Architecture & How It Works
 
 This application moves beyond traditional computer vision pipelines (which often chain multiple specialized models like YOLO for objects + PoseNet for posture) by utilizing a **Unified Multimodal AI Pipeline**. 
 
-### 🔄 End-to-End Data Flow
+### End-to-End Data Flow
 
 The system processes visual data in a real-time loop, transforming raw video frames into actionable safety insights.
 
@@ -98,7 +98,7 @@ graph TD
     class H accent;
 ```
 
-### 🧠 The Unified Multimodal Pipeline
+### The Unified Multimodal Pipeline
 
 Unlike legacy systems that require separate models for "Fire Detection", "PPE Detection", and "Weapon Detection", Smart Vision AI uses a single **Large Multimodal Model (LMM)** to perform all these tasks simultaneously in one pass.
 
@@ -108,7 +108,7 @@ Unlike legacy systems that require separate models for "Fire Detection", "PPE De
     *   *Traditional CV*: Detects "Vest" and "Person". (Doesn't know if the vest is ON the person).
     *   *Smart Vision AI*: "I see a crew member on the main deck. They are wearing a helmet but are missing their high-visibility vest. This constitutes a PPE violation."
 
-### ⚡ Real-Time "Round-Robin" Scanning Engine
+### Real-Time "Round-Robin" Scanning Engine
 
 To handle multiple camera feeds efficiently without overloading the network or API quotas, the application utilizes a smart **Round-Robin Scanning Engine**:
 
@@ -207,7 +207,7 @@ smart-vision-ai/
 | Admin    | `admin`   | `admin123`    |
 | Operator | `operator`| `operator123` |
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
@@ -217,6 +217,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.

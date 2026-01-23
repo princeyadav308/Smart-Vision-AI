@@ -75,6 +75,21 @@ This application moves beyond traditional computer vision pipelines (which often
 The system processes visual data in a real-time loop, transforming raw video frames into actionable safety insights.
 
 ```mermaid
+%%{
+  init: {
+    'theme': 'base',
+    'themeVariables': {
+      'primaryColor': '#2E90FA',
+      'primaryTextColor': '#FFFFFF',
+      'primaryBorderColor': '#B2DDFF',
+      'lineColor': '#2E90FA',
+      'secondaryColor': '#1D2939',
+      'tertiaryColor': '#1D2939',
+      'fontFamily': 'Inter, sans-serif',
+      'fontSize': '16px'
+    }
+  }
+}%%
 mindmap
   root((Smart Vision AI))
     Input Sources

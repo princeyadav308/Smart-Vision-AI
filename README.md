@@ -1,13 +1,13 @@
-# 🚢 Smart Vision AI - Maritime Safety System
+# Smart Vision AI - Maritime Safety System
 
 A sophisticated AI-powered computer vision system designed to enhance safety protocols in maritime environments. This application utilizes Google's Gemini AI to perform real-time visual analysis of camera feeds, detecting safety violations, hazards, and ensuring crew compliance with safety standards.
 
 ![Dashboard Preview](assets/screenshots/dashboard_preview.png)
 *(Smart Vision AI Dashboard)*
 
-## 🌟 Key Features
+## Key Features
 
-### 🛡️ AI-Powered Safety Monitoring
+### AI-Powered Safety Monitoring
 - **Real-time PPE Detection**: Automatically detects if crew members are wearing required Personal Protective Equipment (Helmets, Vests, Gloves, etc.).
   
   ![PPE Detection](assets/screenshots/image1.png)
@@ -34,7 +34,7 @@ A sophisticated AI-powered computer vision system designed to enhance safety pro
   
   ![Man Overboard](assets/screenshots/image13.png)
 
-### 📊 Real-Time Analytics Dashboard
+### Real-Time Analytics Dashboard
 - **Live Video Feed**: Low-latency video streaming with analyzing overlays.
 - **Safety Score Gauge**: Dynamic safety rating (0-100%) based on active alerts and compliance history.
 - **Violation Statistics**: Interactive bar charts and activity graphs showing violation trends by type and time.
@@ -42,16 +42,16 @@ A sophisticated AI-powered computer vision system designed to enhance safety pro
   
   ![Live Alert Feed](assets/screenshots/live_alert_feed.png)
 
-### 🤖 Interactive AI Assistant
+### Interactive AI Assistant
 - **Built-in Chatbot**: Context-aware AI assistant that can answer questions about current safety status, historical data, and specific regulations.
 - **Alert Analysis**: "Analyze" button for specific alerts to get detailed AI-generated insights and recommendations.
 
-### 🚨 Auditory & Visual Alerts
+### Auditory & Visual Alerts
 - **Audio Alarm System**: Distinct warning sounds based on alert severity (Beeps for warnings, Sirens for critical hazards).
 - **Visual Indicators**: Screen flashing and color-coded status indicators for immediate awareness.
 - **Evidence Capture**: Automated screenshots of violations for documentation and review.
 
-### 🔐 Secure Access
+### Secure Access
 - **Role-Based Authentication**: Secure login system to prevent unauthorized access.
 - **Session Management**: Auto-logout and session persistence.
 
@@ -86,7 +86,7 @@ smart-vision-ai/
 └── 📄 tailwind.config.js   # Tailwind styling configuration
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js (v16 or higher)
@@ -122,7 +122,7 @@ smart-vision-ai/
    npm run build
    ```
 
-## 🔑 Default Credentials (Demo)
+## Default Credentials (Demo)
 
 | Role     | User ID   | Password      |
 |----------|-----------|---------------|

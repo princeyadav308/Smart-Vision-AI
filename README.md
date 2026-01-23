@@ -1,6 +1,6 @@
 # Smart Vision AI - Maritime Safety System
 
-A sophisticated AI-powered computer vision system designed to enhance safety protocols in maritime environments. This application utilizes Google's Gemini AI to perform real-time visual analysis of camera feeds, detecting safety violations, hazards, and ensuring crew compliance with safety standards.
+A sophisticated AI-powered computer vision system designed to enhance safety protocols in maritime environments. This application perform real-time visual analysis of camera feeds, detecting safety violations, hazards, and ensuring crew compliance with safety standards.
 
 ![Dashboard Preview](assets/screenshots/dashboard_preview.png)
 *(Smart Vision AI Dashboard)*

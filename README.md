@@ -11,6 +11,7 @@ A sophisticated AI-powered computer vision system designed to enhance safety pro
 - **Real-time PPE Detection**: Automatically detects if crew members are wearing required Personal Protective Equipment (Helmets, Vests, Gloves, etc.).
   
   ![PPE Detection](assets/screenshots/image1.png)
+  
   *(Example: PPE Violation - Missing Gloves)*
 
 - **Hazard Detection**: Identifies environmental hazards like Fire, Smoke, or Spills (Oil/Chemical).
@@ -64,6 +65,82 @@ A sophisticated AI-powered computer vision system designed to enhance safety pro
 - **AI Integration**: [Google Gemini 1.5 Flash API](https://deepmind.google/technologies/gemini/)
 - **Icons**: [Lucide React](https://lucide.dev/)
 - **State Management**: React Hooks & Context
+
+## 🏗️ System Architecture & How It Works
+
+This application moves beyond traditional computer vision pipelines (which often chain multiple specialized models like YOLO for objects + PoseNet for posture) by utilizing a **Unified Multimodal AI Pipeline**. 
+
+### 🔄 End-to-End Data Flow
+
+The system processes visual data in a real-time loop, transforming raw video frames into actionable safety insights.
+
+```mermaid
+mindmap
+  root((Smart Vision AI))
+    Input Sources
+      CCTV
+      Webcams
+    Processing
+      VideoFeed Component
+        Screen Capture
+        Compression
+      Scanning Engine
+    AI Analysis
+      Gemini 1.5 Flash API
+        Unified Vision Analysis
+        Multimodal Reasoning
+    Output
+      Response Parsing
+        Bounding Boxes
+        Labels
+      Alert System
+        Critical Alerts
+```
+
+### 🧠 The Unified Multimodal Pipeline
+
+Unlike legacy systems that require separate models for "Fire Detection", "PPE Detection", and "Weapon Detection", Smart Vision AI uses a single **Large Multimodal Model (LMM)** to perform all these tasks simultaneously in one pass.
+
+1.  **Visual Context Understanding**: The AI doesn't just "see" pixels; it understands the context of a maritime vessel. It knows that a person on deck needs a life vest, whereas a person in the mess hall might not.
+2.  **Single-Shot Inference**: We send a single video frame to the AI with a comprehensive `System Instruction`. This instruction acts as a "program" for the AI, defining logic for 10+ distinct safety modules (Fire, PPE, Intrusion, Man Overboard, etc.).
+3.  **Complex Reasoning**: The model can perform complex logic that traditional CV struggles with.
+    *   *Traditional CV*: Detects "Vest" and "Person". (Doesn't know if the vest is ON the person).
+    *   *Smart Vision AI*: "I see a crew member on the main deck. They are wearing a helmet but are missing their high-visibility vest. This constitutes a PPE violation."
+
+### ⚡ Real-Time "Round-Robin" Scanning Engine
+
+To handle multiple camera feeds efficiently without overloading the network or API quotas, the application utilizes a smart **Round-Robin Scanning Engine**:
+
+```mermaid
+sequenceDiagram
+    participant App as Application
+    participant Cam1 as Camera 01
+    participant Cam2 as Camera 02
+    participant Cam3 as Camera 03
+    participant AI as AI Service
+
+    loop Every 500ms
+        App->>Cam1: Capture Frame
+        App->>AI: Analyze Cam1 Frame
+        AI-->>App: Results (Cam1)
+        Note right of App: Update Overlay Cam1
+        
+        App->>Cam2: Capture Frame
+        App->>AI: Analyze Cam2 Frame
+        AI-->>App: Results (Cam2)
+        Note right of App: Update Overlay Cam2
+        
+        App->>Cam3: Capture Frame
+        App->>AI: Analyze Cam3 Frame
+        AI-->>App: Results (Cam3)
+        Note right of App: Update Overlay Cam3
+    end
+```
+
+**Tech Behind It:**
+- **Canvas Extraction**: Video frames are captured onto an HTML5 Canvas element off-screen.
+- **Compression**: Frames are converted to optimized JPEG format to balance quality and transmission speed.
+- **State Management**: React State holds the latest detection results for *all* cameras, ensuring that even while the AI analyzes Camera 2, the bounding boxes for Camera 1 remain visible on screen, creating a smooth user experience.
 
 ## 📂 Project Structure
 

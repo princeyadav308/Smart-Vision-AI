@@ -75,41 +75,27 @@ This application moves beyond traditional computer vision pipelines (which often
 The system processes visual data in a real-time loop, transforming raw video frames into actionable safety insights.
 
 ```mermaid
-%%{
-  init: {
-    'theme': 'base',
-    'themeVariables': {
-      'primaryColor': '#2E90FA',
-      'primaryTextColor': '#FFFFFF',
-      'primaryBorderColor': '#B2DDFF',
-      'lineColor': '#2E90FA',
-      'secondaryColor': '#1D2939',
-      'tertiaryColor': '#1D2939',
-      'fontFamily': 'Inter, sans-serif',
-      'fontSize': '16px'
-    }
-  }
-}%%
-mindmap
-  root((Smart Vision AI))
-    Input Sources
-      CCTV
-      Webcams
-    Processing
-      VideoFeed Component
-        Screen Capture
-        Compression
-      Scanning Engine
-    AI Analysis
-      Gemini 1.5 Flash API
-        Unified Vision Analysis
-        Multimodal Reasoning
-    Output
-      Response Parsing
-        Bounding Boxes
-        Labels
-      Alert System
-        Critical Alerts
+graph TD
+    A[CCTV / Webcams] -->|Raw Video Feed| B(VideoFeed Component)
+    B -->|Screen Capture & Compression| C{Scanning Engine}
+    C -->|High-Quality JPEG Base64| D[Gemini 1.5 Flash API]
+    
+    subgraph "Cloud AI Processing"
+        D -->|Unified Vision Analysis| E[Multimodal Reasoning]
+    end
+    
+    E -->|Structured JSON Response| F[Response Parsing]
+    F -->|Bounding Boxes & Labels| G[Canvas Overlay Layer]
+    F -->|Critical Alerts| H[Alert System & Database]
+    
+    %% Project Specific Styling
+    classDef primary fill:#2E90FA,stroke:#B2DDFF,stroke-width:2px,color:white;
+    classDef secondary fill:#1D2939,stroke:#98A2B3,stroke-width:2px,color:white;
+    classDef accent fill:#F04438,stroke:#FECDCA,stroke-width:2px,color:white;
+    
+    class D,E primary;
+    class A,B,C,F,G secondary;
+    class H accent;
 ```
 
 ### 🧠 The Unified Multimodal Pipeline

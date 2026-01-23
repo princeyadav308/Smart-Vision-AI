@@ -2,22 +2,45 @@
 
 A sophisticated AI-powered computer vision system designed to enhance safety protocols in maritime environments. This application utilizes Google's Gemini AI to perform real-time visual analysis of camera feeds, detecting safety violations, hazards, and ensuring crew compliance with safety standards.
 
-![Dashboard Preview](https://images.unsplash.com/photo-1558494949-ef526b0042a0?auto=format&fit=crop&q=80&w=2000)
-*(Note: Replace with actual screenshot of your dashboard)*
+![Dashboard Preview](assets/screenshots/dashboard_preview.png)
+*(Smart Vision AI Dashboard)*
 
 ## 🌟 Key Features
 
 ### 🛡️ AI-Powered Safety Monitoring
 - **Real-time PPE Detection**: Automatically detects if crew members are wearing required Personal Protective Equipment (Helmets, Vests, Gloves, etc.).
-- **Hazard Detection**: Identifies environmental hazards like Fire clature, Smoke, or Spills (Oil/Chemical).
-- **Unattended Area Monitoring**: alerts if critical zones are left unattended for extended periods.
+  
+  ![PPE Detection](assets/screenshots/image1.png)
+  *(Example: PPE Violation - Missing Gloves)*
+
+- **Hazard Detection**: Identifies environmental hazards like Fire, Smoke, or Spills (Oil/Chemical).
+  
+  | Smoke Detection | Fire Detection |
+  |----------------|----------------|
+  | ![Smoke](assets/screenshots/image6.png) | ![Fire](assets/screenshots/image7.png) |
+
+- **Unattended Area Monitoring**: Alerts if critical zones are left unattended for extended periods.
+  
+  ![Unattended Area](assets/screenshots/image14.png)
+
 - **Smart Crowd Analysis**: Detects unauthorized gatherings or overcrowding in restricted areas.
+- **Weapon Detection**: Identifies firearms and knives.
+
+  | Gun Detection | Knife Detection |
+  |--------------|-----------------|
+  | ![Gun](assets/screenshots/image15.png) | ![Knife](assets/screenshots/image16.png) |
+
+- **Man Overboard**: Critical safety alert for person overboard.
+  
+  ![Man Overboard](assets/screenshots/image13.png)
 
 ### 📊 Real-Time Analytics Dashboard
 - **Live Video Feed**: Low-latency video streaming with analyzing overlays.
 - **Safety Score Gauge**: Dynamic safety rating (0-100%) based on active alerts and compliance history.
 - **Violation Statistics**: Interactive bar charts and activity graphs showing violation trends by type and time.
 - **Live Alert Feed**: Instant notifications for all detected events with severity levels (Low, Medium, High, Critical).
+  
+  ![Live Alert Feed](assets/screenshots/live_alert_feed.png)
 
 ### 🤖 Interactive AI Assistant
 - **Built-in Chatbot**: Context-aware AI assistant that can answer questions about current safety status, historical data, and specific regulations.

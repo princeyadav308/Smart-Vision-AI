@@ -200,13 +200,6 @@ smart-vision-ai/
    npm run build
    ```
 
-## Default Credentials (Demo)
-
-| Role     | User ID   | Password      |
-|----------|-----------|---------------|
-| Admin    | `admin`   | `admin123`    |
-| Operator | `operator`| `operator123` |
-
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.

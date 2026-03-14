@@ -56,7 +56,7 @@ A sophisticated AI-powered computer vision system designed to enhance safety pro
 - **Role-Based Authentication**: Secure login system to prevent unauthorized access.
 - **Session Management**: Auto-logout and session persistence.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Frontend Framework**: [React 18](https://reactjs.org/)
 - **Build Tool**: [Vite](https://vitejs.dev/)
